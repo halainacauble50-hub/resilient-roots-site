@@ -168,27 +168,65 @@ header h1 {
 fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQHezbJfrgg3-vZ6nN8AYUWfg4oxWBegxl4M3_1VTuWMGa5ubLTTh8c8vpKRdOwAeA1hJsB_wPvpb07/pub?gid=127253048&single=true&output=csv')
   .then(response => response.text())
   .then(data => {
-    const rows = data.split('\n').slice(1);
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let field = '';
+      let insideQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const char = text[i];
+        const next = text[i + 1];
+
+        if (char === '"' && insideQuotes && next === '"') {
+          field += '"';
+          i++;
+        } else if (char === '"') {
+          insideQuotes = !insideQuotes;
+        } else if (char === ',' && !insideQuotes) {
+          row.push(field);
+          field = '';
+        } else if ((char === '\n' || char === '\r') && !insideQuotes) {
+          if (char === '\r' && next === '\n') i++;
+
+          row.push(field);
+
+          if (row.some(cell => cell.trim() !== '')) {
+            rows.push(row);
+          }
+
+          row = [];
+          field = '';
+        } else {
+          field += char;
+        }
+      }
+
+      if (field.length || row.length) {
+        row.push(field);
+        rows.push(row);
+      }
+
+      return rows;
+    }
+
+    const rows = parseCSV(data).slice(1);
     const container = document.getElementById('reviews-container');
 
-rows.forEach(row => {
+    rows.forEach(cols => {
 
+      const name = (cols[1] || '').trim();
+      const rating = parseInt(cols[4], 10) || 5;
+      const review = (cols[5] || '').trim();
+      const approved = (cols[6] || '').trim().toUpperCase();
 
-
-
-const cols = row.match(/(".*?"|[^",]+)(?=\s*,|\s*$)/g)?.map(col =>
-  col.replace(/^"|"$/g, '').replace(/""/g, '"')
-) || [];
-
-if (!row.includes(',YES')) return;
-
-const name = cols[1] || '';
-  const rating = parseInt(cols[2]) || 5;
-const review = cols.slice(3, -1).join(',').replace(/,YES$/, '');
- 
+      if (approved !== 'YES') return;
+      if (!name || !review) return;
 
       container.innerHTML += `
         <div class="review-card">
+
           <div class="reviewer" style="text-align:center;">
             ${name}
           </div>
@@ -197,9 +235,10 @@ const review = cols.slice(3, -1).join(',').replace(/,YES$/, '');
             ${review}
           </div>
 
-         <div class="stars" style="text-align:center;">
-  ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)} ${rating}.0 Rating
-</div>
+          <div class="stars" style="text-align:center;">
+            ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)} ${rating}.0 Rating
+          </div>
+
         </div>
       `;
     });

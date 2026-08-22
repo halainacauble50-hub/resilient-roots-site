@@ -211,7 +211,7 @@ fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQHezbJfrgg3-vZ6nN8AYUWfg
       return rows;
     }
 
-    const rows = parseCSV(data).slice(1);
+    const rows = parseCSV(data).slice(1).sort((a, b) => new Date(b[0]) - new Date(a[0]));
     const container = document.getElementById('reviews-container');
 
     rows.forEach(cols => {

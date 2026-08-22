@@ -165,7 +165,7 @@ header h1 {
 
 
 <script>
-fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQHezbJfrgg3-vZ6nN8AYUWfg4oxWBegxl4M3_1VTuWMGa5ubLTTh8c8vpKRdOwAeA1hJsB_wPvpb07/pub?gid=127253048&single=true&output=csv')
+fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQHezbJfrgg3-vZ6nN8AYUWfg4oxWBegxl4M3_1VTuWMGa5ubLTTh8c8vpKRdOwAeA1hJsB_wPvpb07/pub?gid=127253048&single=true&output=csv&t=' + Date.now())
   .then(response => response.text())
   .then(data => {
 

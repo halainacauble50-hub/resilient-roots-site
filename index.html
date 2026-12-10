@@ -269,41 +269,75 @@ box-sizing:border-box;
     <a href="media.html" style="color:white; text-decoration:none; margin:0 15px; font-weight:bold; font-size:1.15rem;">Media &amp; Press</a>
     <a href="contact.html" style="color:white; text-decoration:none; margin:0 15px; font-weight:bold; font-size:1.15rem;">Contact</a>
 </nav>
-<section style="max-width:1100px; margin:30px auto; padding:30px; border-bottom:1px solid #d8cbb9;">
+<section style="max-width:1200px; margin:30px auto; padding:45px 25px; background:linear-gradient(120deg,#f8f2e8,#e9d8bf); border-radius:12px; box-sizing:border-box;">
 
-  <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:35px;">
+<style>
+@keyframes chairFadeIn {
+  from { opacity:0; transform:translateY(15px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.chair-feature {
+  animation:chairFadeIn 1.2s ease-out;
+}
+@media (prefers-reduced-motion:reduce) {
+  .chair-feature { animation:none; }
+}
+</style>
 
-    <a href="thechair.html">
-      <img src="The Chair BOOK ONE.jpg"
-           alt="The Chair — The Beginning"
-           style="width:280px; max-width:100%; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
-    </a>
+<div class="chair-feature" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:45px;">
 
-    <div style="flex:1; min-width:250px;">
+  <a href="thechair.html" style="display:block; max-width:100%;">
+    <img src="The Chair BOOK ONE.jpg"
+         alt="The Chair — The Beginning by Halaina"
+         style="width:340px; max-width:100%; height:auto; border-radius:6px; box-shadow:0 12px 30px rgba(60,35,20,0.25);">
+  </a>
 
-      <div class="eyebrow">COMING SOON — NEW NOVEL</div>
+  <div style="flex:1; min-width:min(280px,100%);">
 
-      <h1>The Chair — The Beginning</h1>
+    <div style="color:#8b7355; font-size:14px; font-weight:bold; letter-spacing:3px;">
+      COMING SOON — A NEW NOVEL BY HALAINA
+    </div>
 
-      <h3>Book One of The Chair Trilogy</h3>
+    <h1 style="color:#781f2b; font-size:clamp(30px,4vw,48px); line-height:1.15; margin:18px 0 10px;">
+      The Chair — The Beginning
+    </h1>
 
-      <p style="font-style:italic; color:#8b7355; font-size:1.2rem;">
-        Some stories stay with you. Some change you.
-      </p>
+    <h3 style="color:#526347; margin:10px 0;">
+      Book One of The Chair Trilogy
+    </h3>
 
-      <p><strong>Every woman who sat in Claire's chair came for a haircut. Not every woman left the same.</strong></p>
+    <p style="font-style:italic; color:#8b7355; font-size:22px;">
+      Some stories stay with you.<br>
+      Some change you.
+    </p>
 
-      <p>Inside a Myrtle Beach hair salon, women share their secrets, face their struggles, rediscover themselves, and form unexpected friendships.</p>
+    <div style="width:75px; height:2px; background:#b69a70; margin:25px 0;"></div>
 
-      <p>A heartfelt novel about friendship, forgiveness, resilience, and the courage to begin again.</p>
+    <p style="font-size:19px; font-weight:bold; color:#4a3028;">
+      Every woman who sat in Claire's chair came for a haircut. Not every woman left the same.
+    </p>
 
-      <p><strong>Coming soon in paperback and Kindle.</strong></p>
+    <p style="font-size:17px; line-height:1.7;">
+      Inside a Myrtle Beach hair salon, women share their secrets, face their struggles, rediscover themselves, and form unexpected friendships.
+    </p>
 
-      <a href="thechair.html" class="button">
+    <p style="font-size:17px; line-height:1.7;">
+      A heartfelt novel about friendship, forgiveness, resilience, and the courage to begin again.
+    </p>
+
+    <p style="color:#781f2b; font-weight:bold; font-size:17px;">
+      Coming soon in paperback and Kindle.
+    </p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:15px; margin-top:25px;">
+
+      <a href="thechair.html"
+         style="display:inline-block; background:#781f2b; color:white; padding:14px 24px; text-decoration:none; border-radius:5px; font-weight:bold;">
         Discover The Chair
       </a>
 
-      <a href="#reader-circle" class="button">
+      <a href="#reader-circle"
+         style="display:inline-block; background:#526347; color:white; padding:14px 24px; text-decoration:none; border-radius:5px; font-weight:bold;">
         Join My Reader Circle
       </a>
 
@@ -311,7 +345,11 @@ box-sizing:border-box;
 
   </div>
 
+</div>
+
 </section>
+
+
 <section class="hero-wrap">
     <div class="top-book-section">
       <div class="book-cover">

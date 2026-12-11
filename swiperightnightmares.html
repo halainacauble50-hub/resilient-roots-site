@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Swipe Right Nightmares by Halaina. Online dating horror stories, humor, practical advice, red flags, and the search for genuine connection.">
+<title>Swipe Right Nightmares | Halaina</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #100d0e;
+    color: #fff4e8;
+}
+
+nav {
+    background: #241a14;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 15px;
+    font-weight: bold;
+    font-size: 1.15rem;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #ef8b91;
+}
+
+.book-feature {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 45px 35px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    background: linear-gradient(135deg, #36131b, #1b1114, #100d0e);
+    border: 1px solid #79313b;
+    border-radius: 12px;
+    animation: cinematicFade 1.5s ease-out;
+}
+
+.book-cover {
+    width: 340px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+}
+
+.book-details {
+    flex: 1;
+    min-width: 280px;
+    max-width: 650px;
+}
+
+.genre {
+    color: #ef8b91;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    color: #fff4e8;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 18px 0 12px;
+}
+
+.subtitle {
+    color: #ef8b91;
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.release {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #ef8b91;
+    color: #ef8b91;
+    border-radius: 4px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hook {
+    color: #ef8b91;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.book-highlights {
+    border-top: 1px solid #79313b;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+.book-highlights h2 {
+    color: #fff4e8;
+    font-size: 24px;
+}
+
+.book-highlights ul {
+    list-style: none;
+    padding: 0;
+}
+
+.book-highlights li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.book-highlights li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    color: #ef8b91;
+    font-weight: bold;
+}
+
+.closing-line {
+    border-top: 1px solid #79313b;
+    border-bottom: 1px solid #79313b;
+    padding: 22px 0;
+    margin: 30px 0;
+    color: #ef8b91;
+    font-size: 23px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 5px;
+    background: #a92335;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #c4384b;
+}
+
+.button.secondary {
+    background: transparent;
+    border: 1px solid #ef8b91;
+    color: #fff4e8;
+}
+
+.advisory {
+    font-size: 13px;
+    color: #d4c2c4;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #241a14;
+    color: #d8bd94;
+    font-size: 14px;
+}
+
+@keyframes cinematicFade {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-feature {
+        animation: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .book-feature {
+        margin: 20px 12px;
+        padding: 25px 20px;
+        gap: 30px;
+    }
+
+    .book-cover {
+        width: 280px;
+    }
+
+    .book-details {
+        min-width: 0;
+        flex-basis: 100%;
+    }
+
+    h1, .subtitle, .genre {
+        text-align: center;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="books.html#upcoming-releases">Upcoming Releases</a>
+    <a href="where-to-buy.html">Where to Buy</a>
+    <a href="about.html">About</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="events.html">Upcoming Events</a>
+    <a href="media.html">Media &amp; Press</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="book-feature">
+
+    <img class="book-cover"
+         src="Swipe Right.jpg"
+         alt="Swipe Right Nightmares by Halaina">
+
+    <div class="book-details">
+
+        <div class="genre">
+            Nonfiction &bull; Dating &amp; Relationships
+        </div>
+
+        <h1>Swipe Right Nightmares</h1>
+
+        <div class="subtitle">
+            Online Dating Horror Stories
+        </div>
+
+        <div class="release">COMING SOON</div>
+
+        <div class="description">
+
+            <p class="hook">
+                REAL STORIES. FAKE AGES.
+                FAKE PICTURES. FAKE PROFILES!
+            </p>
+
+            <p>
+                What happens when the person who walks
+                through the door looks nothing like the
+                person you swiped right on?
+            </p>
+
+            <p>
+                Drawing on ten years of online dating
+                and more than twenty years of conversations
+                behind the salon chair, Halaina delivers a
+                candid, humorous, and sometimes heartbreaking
+                look at modern dating.
+            </p>
+
+            <p>
+                From outdated photographs and misleading
+                profiles to love-bombing, ghosting, romance
+                scams, and dates so ridiculous you can't
+                help but laugh, this book explores what
+                really happens when online connections
+                meet reality.
+            </p>
+
+            <p>
+                More than a collection of dating disasters,
+                it is a practical guide for both men and
+                women who want to recognize warning signs,
+                protect their independence, rebuild their
+                confidence, and find genuine companionship
+                without compromising their self-respect.
+            </p>
+
+        </div>
+
+        <section class="book-highlights">
+
+            <h2>Inside the Book</h2>
+
+            <ul>
+                <li>41 chapters of stories and practical advice</li>
+                <li>Dating after fifty</li>
+                <li>Recognizing deception and manipulation</li>
+                <li>25 red flags and 25 green flags</li>
+                <li>Ready-to-use responses for difficult dating situations</li>
+                <li>Finding genuine connections without losing yourself</li>
+            </ul>
+
+        </section>
+
+        <div class="closing-line">
+            Never give your heart away up front.
+            Let them earn it.
+        </div>
+
+        <div class="buttons">
+
+            <a class="button" href="index.html#reader-circle">
+                Join My Reader Circle
+            </a>
+
+            <a class="button secondary"
+               href="books.html#upcoming-releases">
+                Back to Books
+            </a>
+
+        </div>
+
+        <p class="advisory">
+            The stories draw on personal experiences,
+            conversations with others, composite accounts,
+            and illustrative examples. Names and identifying
+            details have been changed. This book is for
+            informational purposes and is not a substitute
+            for professional advice.
+        </p>
+
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2026 Halaina. All rights reserved.
+</footer>
+
+</body>
+</html>

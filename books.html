@@ -158,23 +158,27 @@ header h1 {
     transform-style:preserve-3d;
 }
 
-@keyframes featuredTurn{
-
-    0%,10%{
-        transform:rotateY(0deg);
+@keyframes featuredTurn {
+    0%, 10% {
+        transform: rotateY(0deg);
     }
 
-    25%,45%{
-        transform:rotateY(-35deg);
+    25%, 35% {
+        transform: rotateY(-35deg);
     }
 
-    60%,80%{
-        transform:rotateY(35deg);
+    45%, 55% {
+        transform: rotateY(0deg);
     }
 
-    100%{
-        transform:rotateY(0deg);
+    70%, 80% {
+        transform: rotateY(35deg);
     }
+
+    90%, 100% {
+        transform: rotateY(0deg);
+    }
+}
 
 }
 </style>

@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Fourth Floor by Halaina. A psychological suspense novel exploring desire, betrayal, corruption, and the price of silence.">
+<title>The Fourth Floor | Halaina</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #140e10;
+    color: #f5eadb;
+}
+
+nav {
+    background: #241a14;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 15px;
+    font-weight: bold;
+    font-size: 1.15rem;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #d6b88b;
+}
+
+.book-feature {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 45px 35px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    background: linear-gradient(135deg, #30151e, #140e10);
+    border: 1px solid #654a37;
+    border-radius: 12px;
+    animation: cinematicFade 1.5s ease-out;
+}
+
+.book-cover {
+    width: 340px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.65);
+}
+
+.book-details {
+    flex: 1;
+    min-width: 280px;
+    max-width: 650px;
+}
+
+.genre {
+    color: #d6b88b;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    color: #f5eadb;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 18px 0 12px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #d6b88b;
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.release {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #b99760;
+    color: #e5c99d;
+    border-radius: 4px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hook {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e5c99d;
+}
+
+.closing-line {
+    border-top: 1px solid #654a37;
+    border-bottom: 1px solid #654a37;
+    padding: 22px 0;
+    margin: 30px 0;
+    color: #e5c99d;
+    font-size: 23px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 5px;
+    background: #b99760;
+    color: #140e10;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #e5c99d;
+}
+
+.button.secondary {
+    background: transparent;
+    border: 1px solid #b99760;
+    color: #e5c99d;
+}
+
+.advisory {
+    font-size: 13px;
+    color: #c5b5a6;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #241a14;
+    color: #d6b88b;
+    font-size: 14px;
+}
+
+@keyframes cinematicFade {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-feature {
+        animation: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .book-feature {
+        margin: 20px 12px;
+        padding: 25px 20px;
+        gap: 30px;
+    }
+
+    .book-cover {
+        width: 280px;
+    }
+
+    .book-details {
+        min-width: 0;
+        flex-basis: 100%;
+    }
+
+    h1, .subtitle, .genre {
+        text-align: center;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="books.html#upcoming-releases">Upcoming Releases</a>
+    <a href="where-to-buy.html">Where to Buy</a>
+    <a href="about.html">About</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="events.html">Upcoming Events</a>
+    <a href="media.html">Media &amp; Press</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="book-feature">
+
+    <img class="book-cover"
+         src="The Fourth Floor.jpg"
+         alt="The Fourth Floor by Halaina">
+
+    <div class="book-details">
+
+        <div class="genre">A Psychological Suspense Novel</div>
+
+        <h1>THE FOURTH FLOOR</h1>
+
+        <div class="subtitle">
+            Some doors change everything.
+        </div>
+
+        <div class="release">COMING SOON</div>
+
+        <div class="description">
+
+            <p class="hook">
+                At the Ashworth Hotel, discretion is a luxury.
+                Silence is a condition.
+            </p>
+
+            <p>
+                When an injury ends Wren Calloway's ballet career,
+                mounting debts leave her struggling to rebuild her
+                life. Working behind the front desk of an exclusive
+                hotel, she accidentally discovers a world hidden
+                from ordinary guests.
+            </p>
+
+            <p>
+                Behind the locked doors of the fourth floor,
+                wealthy and powerful men pay generously for
+                companionship, privacy, and the freedom to
+                escape their respectable lives.
+            </p>
+
+            <p>
+                Offered an opportunity to solve her financial
+                problems, Wren enters a world governed by
+                carefully written rules and unspoken expectations.
+                But an unexpected attraction, a series of
+                unsettling discoveries, and the mysterious
+                disappearance of a woman ten years earlier force
+                her to question everything she has been promised.
+            </p>
+
+            <p>
+                As Wren investigates the secrets surrounding
+                Room 402, she discovers that the people who
+                promise protection may be the very people
+                she should fear.
+            </p>
+
+            <p>
+                A gripping psychological suspense novel exploring
+                desire, betrayal, corruption, and the dangerous
+                consequences of refusing to remain silent.
+            </p>
+
+        </div>
+
+        <div class="closing-line">
+            What happens upstairs stays upstairs.<br>
+            Until someone decides to talk.
+        </div>
+
+        <div class="buttons">
+            <a class="button" href="index.html#reader-circle">
+                Join My Reader Circle
+            </a>
+
+            <a class="button secondary"
+               href="books.html#upcoming-releases">
+                Back to Books
+            </a>
+        </div>
+
+        <p class="advisory">
+            <strong>Mature Content Advisory:</strong>
+            This novel contains adult themes, sexual situations,
+            exploitation, abuse of power, violence, and
+            psychological manipulation. Reader discretion is advised.
+        </p>
+
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2026 Halaina. All rights reserved.
+</footer>
+
+</body>
+</html>

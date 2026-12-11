@@ -133,48 +133,43 @@ header h1 {
     border-radius: 6px;
     margin-top: 40px;
 }
- /* ---------- Featured Book ---------- */
+/* ---------- Featured Book ---------- */
 
-.book{
-    perspective:1200px;
+.book {
+    perspective: 600px;
 }
 
-.book img{
-    transition:transform .35s ease, box-shadow .35s ease;
-    border-radius:8px;
+.book img {
+    transition: transform .35s ease, box-shadow .35s ease;
+    border-radius: 8px;
 }
 
-/* Hover for ALL books */
-
-.book img:hover{
-    transform:translateY(-10px) scale(1.05);
-    box-shadow:0 20px 40px rgba(0,0,0,.30);
+.book:not(.featured) img:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,.30);
 }
 
-/* Only the featured book animates */
-
-.book.featured img{
-    animation:featuredTurn 8s ease-in-out infinite;
-    transform-style:preserve-3d;
+.book.featured img {
+    animation: chairTurn 8s ease-in-out infinite;
+    transform-origin: center center;
 }
 
-@keyframes featuredTurn {
+@keyframes chairTurn {
     0%, 100% {
-        transform: rotateY(0deg);
+        transform: perspective(600px) rotateY(0deg);
     }
 
     25% {
-        transform: rotateY(-45deg);
+        transform: perspective(600px) rotateY(-45deg);
     }
 
     50% {
-        transform: rotateY(0deg);
+        transform: perspective(600px) rotateY(0deg);
     }
 
     75% {
-        transform: rotateY(45deg);
+        transform: perspective(600px) rotateY(45deg);
     }
-}
 }
 </style>
 </head>

@@ -161,35 +161,44 @@
     @media(max-width:345px){.author-panel,.trailer-panel{grid-template-columns:1fr}.author-photo{max-width:155px;margin:0}.trailer-video{max-width:145px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
+<link rel="stylesheet" href="site-navigation.css?v=1">
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap nav-shell">
-      <a class="wordmark" href="index.html" aria-label="Halaina homepage">HALAINA</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="books.html">Books</a>
-        <a href="books.html#upcoming-releases">Upcoming Releases</a>
-        <a href="where-to-buy.html">Where to Buy</a>
-        <a href="about.html">About</a>
-        <a href="reviews.html">Reviews</a>
-        <a href="events.html">Events</a>
-        <a href="media.html">Media &amp; Press</a>
-        <a href="contact.html">Contact</a>
-        <a href="#reader-circle" class="reader-link">Reader Circle</a>
-      </nav>
-      <details class="mobile-nav">
+  <div class="halaina-runner">
+  <div class="halaina-nav-shell">
+    <a class="halaina-wordmark" href="index.html" aria-label="Halaina homepage">HALAINA</a>
+    <nav class="halaina-nav-desktop" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="books.html">Books</a>
+      <a href="books.html#upcoming-releases">Upcoming Releases</a>
+      <a href="where-to-buy.html">Where to Buy</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="events.html">Upcoming Events</a>
+      <a href="media.html">Media &amp; Press</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#reader-circle" class="halaina-reader">Reader Circle</a>
+    </nav>
+    <nav class="halaina-nav-mobile" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="books.html">Books</a>
+      <details class="halaina-menu">
         <summary>Menu ☰</summary>
-        <nav class="menu" aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a><a href="books.html">Books</a>
-          <a href="books.html#upcoming-releases">Upcoming Releases</a><a href="where-to-buy.html">Where to Buy</a>
-          <a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="events.html">Events</a>
-          <a href="media.html">Media &amp; Press</a><a href="contact.html">Contact</a><a href="#reader-circle">Reader Circle</a>
+        <nav class="halaina-menu-links" aria-label="More pages">
+          <a href="books.html#upcoming-releases">Upcoming Releases</a>
+          <a href="where-to-buy.html">Where to Buy</a>
+          <a href="about.html">About</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="events.html">Upcoming Events</a>
+          <a href="media.html">Media &amp; Press</a>
+          <a href="contact.html">Contact</a>
+          <a href="index.html#reader-circle">Reader Circle</a>
         </nav>
       </details>
-    </div>
-  </header>
+    </nav>
+  </div>
+</div>
   <main id="main-content">
     <section class="hero" aria-labelledby="hero-heading">
       <div class="wrap hero-grid">

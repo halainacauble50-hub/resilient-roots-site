@@ -8,16 +8,16 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<title>Upcoming Events | Halaina</title>
+<title>Events &amp; Appearances | Halaina</title>
 
-<meta name="description" content="See upcoming book signings, author appearances, and events featuring Halaina.">
+<meta name="description" content="Explore past book signings and author appearances, find upcoming events, and connect with Halaina.">
 
 <meta name="author" content="Halaina Cauble">
 <meta name="google-site-verification" content="SKKYDcm5EeDFrt8bWdf8eMBhPa41JU0Y18y0mAHfNRk">
 <meta name="robots" content="index, follow">
 
-<meta property="og:title" content="Upcoming Events | Halaina">
-<meta property="og:description" content="Find upcoming book signings, author appearances, and events featuring Halaina.">
+<meta property="og:title" content="Events &amp; Appearances | Halaina">
+<meta property="og:description" content="Explore past book signings and author appearances, find upcoming events, and connect with Halaina.">
 <meta property="og:image" content="https://www.halaina.com/HALAINA.jpg">
 <meta property="og:url" content="https://www.halaina.com/events.html">
 <meta property="og:type" content="website">
@@ -26,8 +26,8 @@
 <link rel="canonical" href="https://www.halaina.com/events.html">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Upcoming Events | Halaina">
-<meta name="twitter:description" content="Find upcoming book signings, author appearances, and events featuring Halaina.">
+<meta name="twitter:title" content="Events &amp; Appearances | Halaina">
+<meta name="twitter:description" content="Explore past book signings and author appearances, find upcoming events, and connect with Halaina.">
 <meta name="twitter:image" content="https://www.halaina.com/HALAINA.jpg">
 <meta name="twitter:url" content="https://www.halaina.com/events.html">
 
@@ -35,9 +35,9 @@
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Upcoming Events",
+  "name": "Events & Appearances",
   "url": "https://www.halaina.com/events.html",
-  "description": "See upcoming book signings, author appearances, and events featuring Halaina.",
+  "description": "Explore past book signings and author appearances, find upcoming events, and connect with Halaina.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "Halaina",
@@ -53,103 +53,29 @@
     
 
 <style>
-body {
-    margin: 0;
-    font-family: Georgia, serif;
-    background: #f6f3ee;
-    color: #2d241c;
-    line-height: 1.7;
-}
-
-header {
-    background: #241a14;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 2.5rem;
-}
-
-.container{
-    max-width:1000px;
-    margin:40px auto;
-    padding:0 20px;
-
-    display:flex;
-    gap:30px;
-    justify-content:center;
-    flex-wrap:wrap;
-}
-
-.event-card{
-    background:white;
-    border-radius:12px;
-    box-shadow:0 2px 8px rgba(0,0,0,.08);
-    padding:15px;
-    box-sizing:border-box;
-    flex: 0 1 calc(50% - 15px);
-    max-width:calc(50% - 15px);
-}
-
-.event-image{
-    display:block;
-    width:100%;
-    max-width:none;
-    height:auto;
-    margin:0;
-    border-radius:10px;
-    box-shadow:0 15px 35px rgba(0,0,0,.18);
-}
-
-
-
-
-.event-title{
-    font-size:1.5rem;
-    font-weight:bold;
-    margin-bottom:10px;
-}
-
-.event-date {
-    color: #8a6f4d;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-.button {
-    display: inline-block;
-    background: #8a6f4d;
-    color: white;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 6px;
-    margin-top: 20px;
-}
-
-.button:hover {
-    opacity: 0.9;
-}
-
-
-.click-note{
-    text-align:center;
-    font-size:.95rem;
-    margin:10px 0 0;
-    color:#8a6f4d;
-    font-weight:bold;
-}
-
-.event-image{
-    cursor:pointer;
-    transition:transform .25s ease;
-}
-
-.event-image:hover{
-    transform:scale(1.02);
-} 
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;background:#f6f3ee;color:#2d241c;line-height:1.65}
+.events-heading{padding:34px 20px;background:#efe5d5;text-align:center;border-bottom:1px solid #d9cbb6}
+.events-heading h1{font-size:clamp(32px,5vw,46px);line-height:1.2;margin:0;color:#241a14}
+.events-wrap{max-width:1040px;margin:36px auto 0;padding:0 22px}
+.events-wrap h2{font-size:clamp(25px,3vw,32px);line-height:1.25;margin:0 0 12px;color:#241a14}
+.events-wrap p{margin:0 0 16px}
+.upcoming-events{padding:27px 30px;background:#fffdf9;border:1px solid #d9cbb6;border-left:4px solid #781f2b;border-radius:8px;margin-bottom:35px}
+.events-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:19px}
+.events-button{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;min-height:44px;background:#241a14;color:#fff;text-decoration:none;border-radius:5px;font:650 14px/1.4 system-ui,sans-serif}
+.events-button:hover{background:#493629}
+.events-button.outline{background:transparent;color:#241a14;border:1px solid #241a14}
+.events-button.outline:hover{background:#efe5d5}
+.events-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.event-card{background:#fffdf9;border:1px solid #e3d9c9;border-radius:9px;overflow:hidden}
+.event-visual{display:block;background:#eee6da;padding:14px}
+.event-image{display:block;width:100%;max-height:370px;object-fit:contain;border-radius:4px}
+.event-description{padding:21px}
+.event-description h3{font-size:23px;line-height:1.3;margin:0 0 8px}
+.event-description p{margin:0 0 10px}
+.flyer-link{font:650 13px/1.4 system-ui,sans-serif;color:#781f2b;text-underline-offset:3px}
+.event-invitation{margin:32px 0 0;padding:24px 0;border-top:1px solid #d9cbb6}
+@media(max-width:650px){.events-wrap{margin-top:22px;padding:0 16px}.events-grid{grid-template-columns:1fr;gap:18px}.upcoming-events{padding:21px}.event-image{max-height:320px}}
 </style>
 
 <link rel="stylesheet" href="site-navigation.css?v=1">
@@ -166,7 +92,7 @@ header h1 {
       <a href="where-to-buy.html">Where to Buy</a>
       <a href="about.html">About</a>
       <a href="reviews.html">Reviews</a>
-      <a href="events.html" aria-current="page">Upcoming Events</a>
+      <a href="events.html" aria-current="page">Events</a>
       <a href="media.html">Media &amp; Press</a>
       <a href="contact.html">Contact</a>
       <a href="index.html#reader-circle" class="halaina-reader">Reader Circle</a>
@@ -181,7 +107,7 @@ header h1 {
           <a href="where-to-buy.html">Where to Buy</a>
           <a href="about.html">About</a>
           <a href="reviews.html">Reviews</a>
-          <a href="events.html" aria-current="page">Upcoming Events</a>
+          <a href="events.html" aria-current="page">Events</a>
           <a href="media.html">Media &amp; Press</a>
           <a href="contact.html">Contact</a>
           <a href="index.html#reader-circle">Reader Circle</a>
@@ -191,53 +117,47 @@ header h1 {
   </div>
 </div>
 
-<header>
-    <h1>Upcoming Events</h1>
+<header class="events-heading">
+  <h1>Events &amp; Appearances</h1>
 </header>
-
-<div class="container">
-
-    <div class="event-card">
-
-       <a href="barnes-noble-signings.jpg" target="_blank">
-    <img
-        src="barnes-noble-signings.jpg"
-        alt="Barnes & Noble Book Signings with Halaina"
-        class="event-image"
-    >
-</a>
-<p class="click-note">🔍 Click image to enlarge</p>
-        <p>
-       <strong>
-    Bring your own copy of <em>Resilient Roots</em> or purchase one at the event for a personalized signing.
-</strong>
-        </p>
-
+<main class="events-wrap">
+  <section class="upcoming-events" aria-labelledby="upcoming-events-heading">
+    <h2 id="upcoming-events-heading">Upcoming Events</h2>
+    <p>No upcoming events are currently announced. Join the Halaina Reader Circle to hear about new book signings, author appearances, and book club events.</p>
+    <div class="events-actions"><a class="events-button" href="index.html#reader-circle">Join the Reader Circle</a></div>
+  </section>
+  <section aria-labelledby="past-events-heading">
+    <h2 id="past-events-heading">Past Events</h2>
+    <p>Explore previous appearances celebrating <em>Resilient Roots</em>.</p>
+    <div class="events-grid">
+      <article class="event-card">
+        <a class="event-visual" href="barnes-noble-signings.jpg" target="_blank" rel="noopener noreferrer" aria-label="View original Barnes &amp; Noble signing flyer">
+          <img src="barnes-noble-signings.jpg" alt="Original flyer for Halaina's past Barnes &amp; Noble book signings" class="event-image" loading="lazy">
+        </a>
+        <div class="event-description">
+          <h3>Barnes &amp; Noble Book Signings</h3>
+          <p>Book signings for <em>Resilient Roots</em>.</p>
+          <a class="flyer-link" href="barnes-noble-signings.jpg" target="_blank" rel="noopener noreferrer">View past event flyer</a>
+        </div>
+      </article>
+      <article class="event-card">
+        <a class="event-visual" href="book-club.jpg" target="_blank" rel="noopener noreferrer" aria-label="View original private book club flyer">
+          <img src="book-club.jpg" alt="Original flyer for Halaina's past private book club discussion" class="event-image" loading="lazy">
+        </a>
+        <div class="event-description">
+          <h3>Private Book Club Discussion</h3>
+          <p>A discussion of <em>Resilient Roots</em>, the story behind the memoir, and the writing process.</p>
+          <a class="flyer-link" href="book-club.jpg" target="_blank" rel="noopener noreferrer">View past event flyer</a>
+        </div>
+      </article>
     </div>
-
-    <div class="event-card">
-
-      <a href="book-club.jpg" target="_blank">
-    <img
-        src="book-club.jpg"
-        alt="Private Book Club Discussion with Halaina"
-        class="event-image"
-    >
-</a>
-<p class="click-note">🔍 Click image to enlarge</p>
-        <p>
-            Halaina has been invited to discuss <em>Resilient Roots</em> with a
-            private book club, sharing the story behind the memoir, the writing
-            process, and the journey that inspired the book.
-        </p>
-
-    </div>
-
-</div>
-
-<div style="text-align:center;">
-    <a href="index.html" class="button">Back to Home</a>
-</div>
-
+  </section>
+  <section class="event-invitation" aria-labelledby="invite-halaina">
+    <h2 id="invite-halaina">Invite Halaina</h2>
+    <p>Interested in a book club discussion, author appearance, or book signing? Get in touch to discuss your event.</p>
+    <a class="events-button outline" href="contact.html">Contact Halaina</a>
+  </section>
+</main>
+<div class="halaina-return"><a href="index.html">Back to Home</a></div>
 </body>
 </html>

@@ -144,6 +144,15 @@ header h1 {
         margin-bottom:30px;
     }
 }
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:start;margin:26px auto;max-width:1050px}
+.contact-card,.form-card{background:#fffdf9;border:1px solid #d9cbb6;border-radius:10px;padding:26px;box-sizing:border-box;min-width:0}
+.contact-card a{overflow-wrap:anywhere}
+.email-actions{display:flex;flex-wrap:wrap;gap:10px}
+.email-actions .button{margin-top:8px;padding:10px 15px;font:650 14px/1.4 system-ui,sans-serif}
+.button.copy-draft{background:transparent;color:#3a2e25;border:1px solid #3a2e25;cursor:pointer;margin-left:4px;font:650 14px/1.4 system-ui,sans-serif}
+#contact-draft .button{font:650 14px/1.4 system-ui,sans-serif;}
+#contact-draft input,#contact-draft select,#contact-draft textarea{max-width:100%;font:inherit}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr;padding:0 15px}.contact-card,.form-card{padding:21px}}
 </style>
 <link rel="stylesheet" href="site-navigation.css?v=1">
 </head>
@@ -197,9 +206,6 @@ header h1 {
 <p>I'd love to hear from readers, book clubs, libraries, schools, bookstores, podcast hosts, and event organizers.
   Whether you have a question about one of my books, would like to schedule a book signing or speaking engagement, or simply want to say hello, I'd be honored to hear from you.</p>
   <div class="contact-columns">
-<div id="success-message" style="display:none; background:#eaf7ea; color:#2d6a2d; border:1px solid #9fd49f; padding:15px; margin:25px 0; border-radius:8px; text-align:center; font-weight:bold;">
-    ✓ Thank you! Your message has been sent successfully. I'll get back to you as soon as I can.
-</div>
 <div class="contact-grid">
 
     <div class="contact-card">
@@ -208,12 +214,16 @@ header h1 {
 
        <p style="margin:0 0 12px 0;">
 <strong>Email:</strong>
-<a href="mailto:contact@halaina.com">
-contact@halaina.com
+<a href="mailto:halainacauble50@gmail.com">
+halainacauble50@gmail.com
 </a>
 </p>
+<div class="email-actions">
+  <a href="mailto:halainacauble50@gmail.com" class="button">Email Halaina</a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=halainacauble50@gmail.com" target="_blank" rel="noopener noreferrer" class="button copy-draft">Open Gmail</a>
+</div>
 
-<p style="margin:0;">
+<p style="margin:14px 0 0;">
 <strong>Phone:</strong>
 <a href="tel:8439070755">
 (843) 907-0755
@@ -224,14 +234,11 @@ contact@halaina.com
 
     <div class="form-card">
 
-        <h2 style="margin-top:0;">Send Me a Message</h2>
+        <h2 style="margin-top:0;">Write to Halaina</h2>
+<p>Fill in your details below to prepare an email. Review the draft in your email app and press Send.</p>
 
 
-<form action="https://formsubmit.co/contact@halaina.com" method="POST">
-
-    <input type="hidden" name="_subject" value="New message from Halaina.com">
-    <input type="hidden" name="_captcha" value="false">
-   <input type="hidden" name="_next" value="https://halaina.com/contact.html?success=1">
+<form id="contact-draft" action="mailto:halainacauble50@gmail.com" method="post" enctype="text/plain">
 
     <div style="display:flex; gap:15px; flex-wrap:wrap;">
 
@@ -293,8 +300,10 @@ contact@halaina.com
         type="submit"
         class="button"
         style="border:none; cursor:pointer;">
-        Send Message
+        Open Email Draft
    </button>
+   <button type="button" class="button copy-draft" id="copy-draft">Copy Message</button>
+   <p id="draft-status" role="status" aria-live="polite" style="margin-top:14px;"></p>
 
 </form>
 
@@ -302,9 +311,34 @@ contact@halaina.com
 
 </div>
 <script>
-if (window.location.search.includes("success=1")) {
-    document.getElementById("success-message").style.display = "block";
-}
+(function () {
+  const form = document.getElementById('contact-draft');
+  const status = document.getElementById('draft-status');
+  const recipient = 'halainacauble50@gmail.com';
+  function makeDraft() {
+    const values = new FormData(form);
+    const name = [values.get('First Name'), values.get('Last Name')].join(' ').trim();
+    const subject = 'Halaina.com — ' + values.get('Subject');
+    const body = 'Name: ' + name + '\nEmail: ' + values.get('Email') + '\nSubject: ' + values.get('Subject') + '\n\n' + values.get('Message');
+    return {subject, body};
+  }
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const draft = makeDraft();
+    status.textContent = 'Review and send the draft in your email app. If nothing opens, copy your message and email Halaina directly.';
+    window.location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(draft.subject) + '&body=' + encodeURIComponent(draft.body);
+  });
+  document.getElementById('copy-draft').addEventListener('click', async function () {
+    if (!form.reportValidity()) return;
+    const draft = makeDraft();
+    try {
+      await navigator.clipboard.writeText('To: ' + recipient + '\nSubject: ' + draft.subject + '\n\n' + draft.body);
+      status.textContent = 'Message copied. Paste it into your email app, address it to Halaina and press Send.';
+    } catch (error) {
+      status.textContent = 'Copying was unavailable. Please select and copy your message manually.';
+    }
+  });
+})();
 </script>
 <div class="halaina-return"><a href="index.html">Back to Home</a></div>
 </body>

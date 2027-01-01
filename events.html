@@ -76,6 +76,11 @@ body{margin:0;font-family:Georgia,serif;background:#f6f3ee;color:#2d241c;line-he
 .flyer-link{font:650 13px/1.4 system-ui,sans-serif;color:#781f2b;text-underline-offset:3px}
 .event-invitation{margin:32px 0 0;padding:24px 0;border-top:1px solid #d9cbb6}
 @media(max-width:650px){.events-wrap{margin-top:22px;padding:0 16px}.events-grid{grid-template-columns:1fr;gap:18px}.upcoming-events{padding:21px}.event-image{max-height:320px}}
+.event-archive-date{font:650 13px/1.5 system-ui,sans-serif;color:#69533c;margin-bottom:9px!important}
+.archive-note{font-size:14px;color:#6c5c4e;margin:15px 0 24px!important}
+.current-memoir{display:grid;grid-template-columns:116px 1fr;gap:24px;align-items:center;background:#fffdf9;border:1px solid #d9cbb6;border-radius:8px;padding:22px;margin-top:28px}
+.current-memoir img{display:block;width:100%;height:auto;border-radius:5px}
+@media(max-width:420px){.current-memoir{grid-template-columns:84px 1fr;gap:14px;padding:16px}.current-memoir h2{font-size:25px}}
 </style>
 
 <link rel="stylesheet" href="site-navigation.css?v=1">
@@ -128,28 +133,32 @@ body{margin:0;font-family:Georgia,serif;background:#f6f3ee;color:#2d241c;line-he
   </section>
   <section aria-labelledby="past-events-heading">
     <h2 id="past-events-heading">Past Events</h2>
-    <p>Explore previous appearances celebrating <em>Resilient Roots</em>.</p>
     <div class="events-grid">
       <article class="event-card">
-        <a class="event-visual" href="barnes-noble-signings.jpg" target="_blank" rel="noopener noreferrer" aria-label="View original Barnes &amp; Noble signing flyer">
-          <img src="barnes-noble-signings.jpg" alt="Original flyer for Halaina's past Barnes &amp; Noble book signings" class="event-image" loading="lazy">
-        </a>
         <div class="event-description">
+          <p class="event-archive-date">September 5 &amp; 12, 2026</p>
           <h3>Barnes &amp; Noble Book Signings</h3>
-          <p>Book signings for <em>Resilient Roots</em>.</p>
-          <a class="flyer-link" href="barnes-noble-signings.jpg" target="_blank" rel="noopener noreferrer">View past event flyer</a>
+          <p>Book signings for <em>Resilient Roots</em> in Myrtle Beach and Mount Pleasant, South Carolina.</p>
+          <a class="flyer-link" href="barnes-noble-signings.jpg" target="_blank" rel="noopener noreferrer">View original event flyer</a>
         </div>
       </article>
       <article class="event-card">
-        <a class="event-visual" href="book-club.jpg" target="_blank" rel="noopener noreferrer" aria-label="View original private book club flyer">
-          <img src="book-club.jpg" alt="Original flyer for Halaina's past private book club discussion" class="event-image" loading="lazy">
-        </a>
         <div class="event-description">
+          <p class="event-archive-date">August 13, 2026</p>
           <h3>Private Book Club Discussion</h3>
           <p>A discussion of <em>Resilient Roots</em>, the story behind the memoir, and the writing process.</p>
-          <a class="flyer-link" href="book-club.jpg" target="_blank" rel="noopener noreferrer">View past event flyer</a>
+          <a class="flyer-link" href="book-club.jpg" target="_blank" rel="noopener noreferrer">View original event flyer</a>
         </div>
       </article>
+    </div>
+    <p class="archive-note">Original event flyers show the book cover used at the time of each appearance.</p>
+  </section>
+  <section class="current-memoir" aria-labelledby="current-memoir-heading">
+    <a href="resilientroots.html"><img src="Resilient Roots.jpg" alt="Current Resilient Roots book cover" loading="lazy"></a>
+    <div>
+      <h2 id="current-memoir-heading">Resilient Roots</h2>
+      <p>Discover the memoir behind these appearances, featuring the current cover.</p>
+      <a class="events-button outline" href="resilientroots.html">Explore the Book</a>
     </div>
   </section>
   <section class="event-invitation" aria-labelledby="invite-halaina">

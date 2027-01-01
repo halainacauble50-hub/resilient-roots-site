@@ -1,70 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://www.halaina.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/books.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/resilientroots.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/milesfromhome.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/rootedintruth.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/onelandtwosides.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/inheritedstrength.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/thechair.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/events.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/reviews.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.halaina.com/where-to-buy.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.halaina.com/</loc></url>
+  <url><loc>https://www.halaina.com/about.html</loc></url>
+  <url><loc>https://www.halaina.com/books.html</loc></url>
+  <url><loc>https://www.halaina.com/events.html</loc></url>
+  <url><loc>https://www.halaina.com/media.html</loc></url>
+  <url><loc>https://www.halaina.com/contact.html</loc></url>
+  <url><loc>https://www.halaina.com/reviews.html</loc></url>
+  <url><loc>https://www.halaina.com/where-to-buy.html</loc></url>
+  <url><loc>https://www.halaina.com/thechair.html</loc></url>
+  <url><loc>https://www.halaina.com/thechair2.html</loc></url>
+  <url><loc>https://www.halaina.com/thechair3.html</loc></url>
+  <url><loc>https://www.halaina.com/resilientroots.html</loc></url>
+  <url><loc>https://www.halaina.com/inheritedstrength.html</loc></url>
+  <url><loc>https://www.halaina.com/onelandtwosides.html</loc></url>
+  <url><loc>https://www.halaina.com/milesfromhome.html</loc></url>
+  <url><loc>https://www.halaina.com/rootedintruth.html</loc></url>
+  <url><loc>https://www.halaina.com/thevoicebetweenus.html</loc></url>
+  <url><loc>https://www.halaina.com/thefourthfloor.html</loc></url>
+  <url><loc>https://www.halaina.com/swiperightnightmares.html</loc></url>
 </urlset>

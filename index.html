@@ -52,7 +52,7 @@
     .release-label{display:inline-flex;align-items:center;gap:9px;color:var(--forest);font:700 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px}
     .release-label:before{content:"";background:var(--forest);width:8px;height:8px;border-radius:50%}
     h1,h2,h3,p{margin-top:0} h1,h2,h3{font-weight:400;line-height:1.14}
-    .hero h1{font-size:clamp(42px,4.3vw,68px);letter-spacing:-.04em;color:var(--wine);margin:0 0 14px}
+    .hero h1{font-size:clamp(42px,4.3vw,68px);letter-spacing:-.04em;color:#181818;margin:0 0 14px}
     .hero .tagline{font-size:clamp(21px,2.1vw,28px);font-style:italic;line-height:1.35;color:var(--forest);margin:0 0 20px}
     .hero p:not(.release-label):not(.tagline){font-size:18px;line-height:1.65;color:#534439;margin-bottom:24px;max-width:500px}
     .actions{display:flex;gap:11px;flex-wrap:wrap;align-items:center}
@@ -60,6 +60,10 @@
     .btn:hover{background:#5b1e29;border-color:#5b1e29;transform:translateY(-1px)}
     .btn.secondary{background:transparent;color:var(--wine);border-color:var(--wine)}
     .btn.secondary:hover{background:#ead9d1}
+    .hero .btn:not(.secondary){background:#181818;border-color:#181818;color:#fff}
+    .hero .btn:not(.secondary):hover{background:#393939;border-color:#393939}
+    .hero .btn.secondary{color:#181818;border-color:#181818}
+    .hero .btn.secondary:hover{background:#e5ded1}
     .btn.forest{background:var(--forest);border-color:var(--forest)}.btn.forest:hover{background:#304735}
     .text-link{font:700 13px/1.5 var(--sans);text-decoration-thickness:1px;text-underline-offset:4px;color:var(--wine)}
     .hero .trail-link{display:inline-block;margin-top:17px}
@@ -70,7 +74,11 @@
     .book-tile:hover .cover{transform:translateY(-5px)}
     .book-tile strong{display:block;font-size:18px;line-height:1.4;margin-top:13px}
     .book-tile span{display:block;font:600 11px/1.5 var(--sans);color:var(--muted)}
-    .book-tile.featured span{color:var(--forest);font-weight:750}
+    .book-tile.book-one{color:#181818}
+    .book-tile.book-two{color:#17452c}
+    .book-tile.book-three{color:#781f2b}
+    .book-tile span{color:inherit}
+    .book-tile.featured span{font-weight:750}
     .section{padding:56px 0}
     .section h2{font-size:clamp(30px,3.2vw,44px);letter-spacing:-.025em;color:var(--wine);margin-bottom:13px}
     .section h3{font-size:clamp(24px,2.4vw,31px);margin-bottom:12px}
@@ -187,7 +195,7 @@
       <div class="wrap hero-grid">
         <div>
           <p class="release-label">NEW RELEASE · AVAILABLE NOW</p>
-          <h1 id="hero-heading">The Chair<span style="display:block;font-size:.55em;letter-spacing:-.015em;margin-top:7px;color:#6a4935;">Book One</span></h1>
+          <h1 id="hero-heading">The Chair<span style="display:block;font-size:.55em;letter-spacing:-.015em;margin-top:7px;color:#181818;">Book One</span></h1>
           <p class="tagline">Come as strangers.<br>Leave as friends.</p>
           <p>Every woman who sat in Claire's chair came for a haircut. Not every woman left the same. A heartfelt novel about friendship, forgiveness, resilience, and the courage to begin again.</p>
           <div class="actions">
@@ -197,15 +205,15 @@
           <a class="text-link trail-link" href="#chair-trailer">▶ Watch the trailer</a>
         </div>
         <div class="trilogy" aria-label="The Chair trilogy">
-          <a class="book-tile featured" href="thechair.html">
+          <a class="book-tile featured book-one" href="thechair.html">
             <img class="cover" src="the-chair-book-one.webp" alt="The Chair Book One, black salon chair" width="1280" height="2048" fetchpriority="high">
             <strong>Book One</strong><span>Available now</span>
           </a>
-          <a class="book-tile" href="thechair2.html">
+          <a class="book-tile book-two" href="thechair2.html">
             <img class="cover" src="the-chair-book-two.webp" alt="The Chair Book Two, green salon chair" width="1365" height="2048">
             <strong>Book Two</strong><span>April 15, 2027</span>
           </a>
-          <a class="book-tile" href="thechair3.html">
+          <a class="book-tile book-three" href="thechair3.html">
             <img class="cover" src="the-chair-book-three.webp" alt="The Chair Book Three, burgundy salon chair" width="1365" height="2048">
             <strong>Book Three</strong><span>August 15, 2027</span>
           </a>

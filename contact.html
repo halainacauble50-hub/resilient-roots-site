@@ -153,6 +153,15 @@ header h1 {
 #contact-draft .button{font:650 14px/1.4 system-ui,sans-serif;}
 #contact-draft input,#contact-draft select,#contact-draft textarea{max-width:100%;font:inherit}
 @media(max-width:800px){.contact-grid{grid-template-columns:1fr;padding:0 15px}.contact-card,.form-card{padding:21px}}
+.contact-card h2{margin-top:0;margin-bottom:18px}
+.contact-person{display:grid;grid-template-columns:108px minmax(0,1fr);gap:15px;align-items:center;margin-bottom:14px}
+.contact-portrait{display:block;width:108px;max-width:100%;height:auto;aspect-ratio:640/712;object-fit:cover;border-radius:7px;box-shadow:0 5px 15px #2d241c1f}
+.contact-details{min-width:0;line-height:1.45;font-size:14px}
+.contact-details p{margin:0 0 12px}
+.contact-details p:last-child{margin:0}
+.contact-details a{color:#64382b;overflow-wrap:anywhere}
+@media(max-width:800px){.container{padding:22px 12px}.card{padding:20px}.contact-grid{padding:0}.contact-person{grid-template-columns:100px minmax(0,1fr)}}
+@media(max-width:390px){.container{padding:16px 8px}.card{padding:14px}.contact-person{grid-template-columns:78px minmax(0,1fr);gap:10px}.contact-portrait{width:78px}.contact-details{font-size:13px}}
 </style>
 <link rel="stylesheet" href="site-navigation.css?v=1">
 </head>
@@ -208,28 +217,19 @@ header h1 {
 <div class="contact-grid">
 
     <div class="contact-card">
-
-        <h2>Contact Information</h2>
-
-       <p style="margin:0 0 12px 0;">
-<strong>Email:</strong>
-<a href="mailto:halainacauble50@gmail.com">
-halainacauble50@gmail.com
-</a>
-</p>
-<div class="email-actions">
-  <a href="mailto:halainacauble50@gmail.com" class="button">Email Halaina</a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=halainacauble50@gmail.com" target="_blank" rel="noopener noreferrer" class="button copy-draft">Open Gmail</a>
-</div>
-
-<p style="margin:14px 0 0;">
-<strong>Phone:</strong>
-<a href="tel:8439070755">
-(843) 907-0755
-</a>
-</p>
-
+  <h2>Contact Information</h2>
+  <div class="contact-person">
+    <img class="contact-portrait" src="Halaina-Author.webp" width="640" height="712" alt="Author Halaina Cauble">
+    <div class="contact-details">
+      <p><strong>Email</strong><br><a href="mailto:halainacauble50@gmail.com">halainacauble50@gmail.com</a></p>
+      <p><strong>Phone</strong><br><a href="tel:8439070755">(843) 907-0755</a></p>
     </div>
+  </div>
+  <div class="email-actions">
+    <a href="mailto:halainacauble50@gmail.com" class="button">Email Halaina</a>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=halainacauble50@gmail.com" target="_blank" rel="noopener noreferrer" class="button copy-draft">Open Gmail</a>
+  </div>
+</div>
 
     <div class="form-card">
 
